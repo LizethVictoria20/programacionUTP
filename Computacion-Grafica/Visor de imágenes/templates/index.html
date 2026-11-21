@@ -1,7 +1,15 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PixelLab Sunshine · Visor de imágenes</title><link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}"></head>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>PixelLab Sunshine · Visor de imágenes</title><script>try{const s=localStorage.getItem('pixellab-theme');document.documentElement.dataset.theme=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.theme='light'}</script><link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}"></head>
 <body>
-<header class="top"><div class="brand"><span class="brandmark">◈</span><span>Pixel<span class="accent">Lab</span></span><span class="tag">CREATIVE STUDIO</span></div><div class="top-actions"><span class="shortcut-note">Editor de imágenes · Proyecto académico</span><button id="reset" class="button ghost">↺ Restaurar</button><button id="hist" class="button ghost">▥ Histograma</button><button id="download" class="button primary">↓ Exportar PNG</button></div></header>
+<header class="top">
+  <div class="brand">
+    <span class="brandmark">◈</span>
+    <span>Pixel<span class="accent">Lab</span></span>
+    <span class="tag">CREATIVE STUDIO</span>
+  </div>
+  <div class="top-actions">
+    <span class="shortcut-note">Editor de imágenes · Proyecto académico</span>
+    <button id="themeToggle" class="button ghost theme-toggle" type="button" aria-label="Activar modo oscuro" title="Cambiar tema"><span id="themeIcon" aria-hidden="true">☾</span><span id="themeLabel">Oscuro</span></button><button id="reset" class="button ghost">↺ Restaurar</button><button id="hist" class="button ghost">▥ Histograma</button><button id="download" class="button primary">↓ Exportar PNG</button></div></header>
 <main class="layout"><aside class="sidebar"><div class="side-title"><div><div class="eyebrow">ESPACIO DE TRABAJO</div><h2>Herramientas</h2></div><span class="count">01</span></div>
 <nav class="toolnav" aria-label="Categorías de herramientas"><button class="tooltab active" data-panel="all">Todas</button><button class="tooltab" data-panel="adjust">Ajustes</button><button class="tooltab" data-panel="color">Color</button><button class="tooltab" data-panel="advanced">Avanzado</button></nav><section data-group="file"><h3>01 / Archivo</h3><label class="upload" for="mainFile">＋ &nbsp; Seleccionar imagen <small>JPG, PNG o BMP</small></label><input id="mainFile" type="file" accept="image/jpeg,image/png,image/bmp" hidden><div id="filename" class="filename">Ningún archivo seleccionado</div></section>
 <section data-group="adjust"><h3>02 / Ajustes</h3><div id="controls"></div></section>

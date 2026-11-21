@@ -29,3 +29,162 @@ body{background:var(--cream);min-height:100vh}button,input,select{font-family:in
     text-align: center;
   }
 }
+
+/* Tema oscuro de PixelLab */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --coral: #ff6b52;
+  --pink: #f58aa8;
+  --cream: #12141a;
+  --peach: #252932;
+  --ink: #f3ede8;
+  background: #12141a;
+  color: #f3ede8;
+}
+
+html[data-theme="dark"] body {
+  background: #12141a;
+  color: #f3ede8;
+}
+
+html[data-theme="dark"] .top {
+  background: #181b22;
+  border-bottom-color: #30353f;
+}
+
+html[data-theme="dark"] .tag,
+html[data-theme="dark"] .button.ghost,
+html[data-theme="dark"] .toolnav,
+html[data-theme="dark"] .canvasbar,
+html[data-theme="dark"] .status,
+html[data-theme="dark"] dialog {
+  background: #20242d;
+  border-color: #3a404b;
+  color: #dde1e8;
+}
+
+html[data-theme="dark"] .tag {
+  color: #ff9a88;
+  border-radius: 30px;
+}
+
+html[data-theme="dark"] .shortcut-note,
+html[data-theme="dark"] .workspace-head p,
+html[data-theme="dark"] .filename,
+html[data-theme="dark"] .hint,
+html[data-theme="dark"] .bottom {
+  color: #9da6b5;
+}
+
+html[data-theme="dark"] .layout {
+  background: #12141a;
+}
+
+html[data-theme="dark"] .sidebar {
+  background: #1b1e25;
+  box-shadow: inset 0 0 0 1px #30353f;
+}
+
+html[data-theme="dark"] .side-title h2,
+html[data-theme="dark"] .workspace h1,
+html[data-theme="dark"] .empty h2,
+html[data-theme="dark"] .drop-hint {
+  color: #ff8068;
+}
+
+html[data-theme="dark"] .eyebrow,
+html[data-theme="dark"] .sidebar h3,
+html[data-theme="dark"] .canvaslabel {
+  color: #e9a094;
+}
+
+html[data-theme="dark"] .sidebar section,
+html[data-theme="dark"] .canvasbar,
+html[data-theme="dark"] .toolnav {
+  border-color: #343a45;
+}
+
+html[data-theme="dark"] .tooltab {
+  color: #adb5c2;
+}
+
+html[data-theme="dark"] .tooltab.active {
+  background: #d95343;
+  color: #fff;
+  box-shadow: 0 4px 10px #d9534330;
+}
+
+html[data-theme="dark"] .upload,
+html[data-theme="dark"] .upload.secondary,
+html[data-theme="dark"] select,
+html[data-theme="dark"] input[type="number"],
+html[data-theme="dark"] .mini,
+html[data-theme="dark"] .stage .empty,
+html[data-theme="dark"] .loading {
+  background: #252932;
+  border-color: #474d59;
+  color: #e9edf4;
+}
+
+html[data-theme="dark"] .upload small,
+html[data-theme="dark"] .checks,
+html[data-theme="dark"] .sliderlabel,
+html[data-theme="dark"] .field,
+html[data-theme="dark"] .xy label,
+html[data-theme="dark"] .empty,
+html[data-theme="dark"] .empty p {
+  color: #adb5c2;
+}
+
+html[data-theme="dark"] .stage {
+  background-color: #171a20;
+  background-image:
+    linear-gradient(45deg, #20242b 25%, transparent 25%),
+    linear-gradient(-45deg, #20242b 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #20242b 75%),
+    linear-gradient(-45deg, transparent 75%, #20242b 75%);
+  border-color: #343a45;
+}
+
+html[data-theme="dark"] .stage .empty {
+  box-shadow: 0 14px 45px #0006;
+  border-color: #454b56;
+}
+
+html[data-theme="dark"] .stage img {
+  box-shadow: 0 20px 50px #0009;
+}
+
+html[data-theme="dark"] .mini:hover:not(:disabled),
+html[data-theme="dark"] .mini.active {
+  background: #d95343;
+  border-color: #ff8068;
+  color: #fff;
+}
+
+html[data-theme="dark"] dialog {
+  box-shadow: 0 30px 90px #000b;
+}
+
+html[data-theme="dark"] dialog::backdrop {
+  background: #050608cc;
+}
+
+html[data-theme="dark"] #toast {
+  background: #d95343;
+  box-shadow: 0 12px 35px #0008;
+}
+
+html[data-theme="dark"] .app-footer {
+  background: #1b1e25;
+  border: 1px solid #30353f;
+  color: #ff8068;
+  margin: 0;
+  border-radius: 0;
+}
+
+html[data-theme="dark"] .theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}

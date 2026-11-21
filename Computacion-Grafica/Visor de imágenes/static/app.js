@@ -1,5 +1,20 @@
 let session = null, renderController = null, renderTimer = null, previewUrl = null, originalUrl = null, originalWidth = 0, originalHeight = 0, picking = false, renderSeq = 0;
 const $ = id => document.getElementById(id);
+function applyTheme(theme) {
+ const dark=theme==='dark';
+ document.documentElement.dataset.theme=theme;
+ $('themeIcon').textContent=dark?'☀':'☾';
+ $('themeLabel').textContent=dark?'Claro':'Oscuro';
+ $('themeToggle').setAttribute('aria-label',dark?'Activar modo claro':'Activar modo oscuro');
+ $('themeToggle').setAttribute('title',dark?'Cambiar a modo claro':'Cambiar a modo oscuro');
+}
+const savedTheme=(()=>{try{return localStorage.getItem('pixellab-theme')}catch{return null}})();
+applyTheme(savedTheme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+$('themeToggle').addEventListener('click',()=>{
+ const next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+ applyTheme(next);
+ try{localStorage.setItem('pixellab-theme',next)}catch{}
+});
 const sliders = [
  ['brightness','Brillo',-100,100,0,1,''],['contrast','Contraste',0,3,1,.05,'×'],['rotation','Rotación',0,360,0,1,'°'],
  ['threshold','Umbral',0,255,128,1,''],['zoom','Factor de zoom',1,8,1,.1,'×'],['transparency','Transparencia',0,100,50,1,'%']
