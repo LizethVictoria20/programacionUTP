@@ -44,9 +44,3 @@ Otras teclas: `F` relleno on/off · `+`/`-` grosor · `Z` deshacer · `C` limpia
 - **Elipse (punto medio):** dos regiones (pendiente > -1 y < -1) con parámetros de decisión `p1` y `p2`; simetría de 4 puntos.
 - **Bézier cúbica:** `B(t)=(1-t)³P0+3(1-t)²t·P1+3(1-t)t²·P2+t³P3`; se muestrea `t` y se unen los puntos con Bresenham.
 - **Relleno:** líneas de barrido con regla par-impar (polígonos); para circunferencia/elipse, relleno entre el mínimo y máximo x de cada fila.
-
-## Guion sugerido para el video (3–5 min)
-1. Presentar la estructura de módulos (algoritmos / figuras / interfaz).
-2. Mostrar cada figura en vivo (líneas DDA vs Bresenham, círculo, elipse, polígono, Bézier).
-3. Cambiar colores por tipo, activar relleno, grosor, deshacer y limpiar.
-4. Explicar brevemente el código de DDA, Bresenham y Bézier.
