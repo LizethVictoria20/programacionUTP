@@ -1,0 +1,7 @@
+python3 -m venv .venv
+
+source .venv/bin/activate
+
+python -m pip install --no-cache-dir -r requirements.txt
+
+python -m streamlit run app.py
